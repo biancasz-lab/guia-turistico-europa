@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site: Guia de Destinos Turísticos na Europa</title>
+  <link rel="stylesheet" href="styles-site.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-name">Projeto Guia Destinos Turísticos na Europa</span>
+        <span class="brand-tagline">Destinos imperdíveis no coração da Europa!</span>
+      </div>
+      <nav class="main-nav">
+        <a href="#sobre" class="nav-link active">Sobre</a>
+        <a href="#destinos" class="nav-link">Destinos</a>
+        <a href="#regioes" class="nav-link">Regiões</a>
+        <a href="#dicas" class="nav-link">Dicas</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- hero do site -->
+    <section class="hero" id="sobre">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Guia editorial de viagem</p>
+        <h1 class="hero-title">À Europa!</h1>
+        <p class="hero-desc">
+          Da grandiosidade dos Alpes às ruas de paralelepípedo de Lisboa, a Europa concentra séculos de história, arte e gastronomia em um único continente. Este site é o seu guia curado para os destinos mais marcantes: dos clássicos indispensáveis às joias escondidas que poucos conhecem.
+        </p>
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-number">44</span>
+            <span class="stat-label">países</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">50+</span>
+            <span class="stat-label">destinos curados</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat">
+            <span class="stat-number">12</span>
+            <span class="stat-label">patrimônios UNESCO</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?w=700&q=80" alt="Vista de Paris ao entardecer" />
+        <div class="hero-caption">Paris, França. Torre Eiffel ao entardecer</div>
+      </div>
+    </section>
+
+    <!-- curiosidades -->
+    <section class="sobre-section">
+      <div class="container">
+        <h2 class="section-title">Por que a Europa?</h2>
+        <div class="sobre-grid">
+          <div class="sobre-card">
+            <div class="sobre-icon">🏛️</div>
+            <h3>História Milenar</h3>
+            <p>Civilizações gregas, romanas, medievais e renascentistas deixaram monumentos que resistem ao tempo. Cada cidade é um museu a céu aberto, onde cada pedra conta uma história.</p>
+          </div>
+          <div class="sobre-card">
+            <div class="sobre-icon">🍷</div>
+            <h3>Gastronomia Única</h3>
+            <p>Da pizza napolitana ao croissant parisiense, dos tapas espanhóis ao schnitzel austríaco — a culinária europeia é diversa, apaixonante e Patrimônio Cultural da Humanidade.</p>
+          </div>
+          <div class="sobre-card">
+            <div class="sobre-icon">🚂</div>
+            <h3>Fácil Deslocamento</h3>
+            <p>A malha ferroviária europeia conecta centenas de cidades com conforto e pontualidade. Com um EuroPass, você atravessa fronteiras sem esforço e explora vários países em uma única viagem.</p>
+          </div>
+          <div class="sobre-card">
+            <div class="sobre-icon">🎭</div>
+            <h3>Arte e Cultura</h3>
+            <p>Museus como o Louvre, os Uffizi e o Prado abrigam obras que definiram a humanidade. Festivais, óperas, carnavais e feiras medievais animam o calendário europeu o ano todo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="destinos-section" id="destinos">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Destinos em Destaque</h2>
+          <p class="section-sub">Explore os lugares mais icônicos e encantadores do continente</p>
+        </div>
+
+        <!-- selecionar destino -->
+        <div class="filtros">
+          <div class="filtro-group">
+            <span class="filtro-label">REGIÃO</span>
+            <div class="filtro-btns">
+              <button class="filtro-btn active">Todos</button>
+              <button class="filtro-btn">Europa Ocidental</button>
+              <button class="filtro-btn">Europa do Sul</button>
+              <button class="filtro-btn">Europa Central</button>
+              <button class="filtro-btn">Europa do Norte</button>
+            </div>
+          </div>
+          <div class="filtro-group">
+            <span class="filtro-label">TIPO</span>
+            <div class="filtro-btns">
+              <button class="filtro-btn active">Todos</button>
+              <button class="filtro-btn">Cidade</button>
+              <button class="filtro-btn">Natureza</button>
+              <button class="filtro-btn">Praia</button>
+              <button class="filtro-btn">Histórico</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- classe de destinos -->
+        <div class="destinos-grid">
+
+          <article class="destino-card destino-card--featured">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80" alt="Paris" class="card-img" />
+              <div class="card-overlay"></div>
+              <span class="card-badge">🇫🇷 França</span>
+              <span class="card-tipo">Cidade</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Paris</h3>
+              <p class="card-region">Europa Ocidental</p>
+              <p class="card-desc">A Cidade-Luz seduz com a Torre Eiffel, o Louvre, e uma atmosfera boulevardeira incomparável. Passeie pela Montmartre, prove um crème brûlée e sinta por que Paris inspira artistas há séculos.</p>
+              <div class="card-meta">
+                <span class="meta-item">✈️ Voos diretos do Brasil</span>
+                <span class="meta-item">📅 Melhor: Abr – Jun</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="destino-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=600&q=80" alt="Roma" class="card-img" />
+              <div class="card-overlay"></div>
+              <span class="card-badge">🇮🇹 Itália</span>
+              <span class="card-tipo">Histórico</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Roma</h3>
+              <p class="card-region">Europa do Sul</p>
+              <p class="card-desc">A Cidade Eterna guarda o Coliseu, o Vaticano e a Fontana di Trevi. Em cada esquina, dois mil anos de história se revelam entre cafés e trattorias.</p>
+              <div class="card-meta">
+                <span class="meta-item">📅 Melhor: Mar – Mai</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="destino-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1558981852-426c173f6b2b?w=600&q=80" alt="Barcelona" class="card-img" />
+              <div class="card-overlay"></div>
+              <span class="card-badge">🇪🇸 Espanha</span>
+              <span class="card-tipo">Cidade</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Barcelona</h3>
+              <p class="card-region">Europa do Sul</p>
+              <p class="card-desc">Gaudí assinou a Sagrada Família e o Park Güell; o mar Mediterrâneo abraça as praias da Barceloneta. A cidade pulsante combina arte, gastronomia e vida noturna.</p>
+              <div class="card-meta">
+                <span class="meta-item">📅 Melhor: Mai – Out</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="destino-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=600&q=80" alt="Santorini" class="card-img" />
+              <div class="card-overlay"></div>
+              <span class="card-badge">🇬🇷 Grécia</span>
+              <span class="card-tipo">Praia</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Santorini</h3>
+              <p class="card-region">Europa do Sul</p>
+              <p class="card-desc">As icônicas cúpulas azuis de Oia contra o Mar Egeu definem uma das paisagens mais fotogradas do mundo. Vinhos locais, pôr do sol cinematográfico e praias de areia vulcânica negra.</p>
+              <div class="card-meta">
+                <span class="meta-item">📅 Melhor: Jun – Set</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="destino-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1529566652340-2c41a1eb6d93?w=600&q=80" alt="Praga" class="card-img" />
+              <div class="card-overlay"></div>
+              <span class="card-badge">🇨🇿 Tchéquia</span>
+              <span class="card-tipo">Histórico</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Praga</h3>
+              <p class="card-region">Europa Central</p>
+              <p class="card-desc">A "Cidade das Cem Torres" preserva um centro medieval intacto e uma vida cultural efervescente. A Ponte Carlos ao amanhecer e o Castelo de Praga ao entardecer são inesquecíveis.</p>
+              <div class="card-meta">
+                <span class="meta-item">📅 Melhor: Abr – Out</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="destino-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1534430480872-3498386e7856?w=600&q=80" alt="Noruega Fiorde" class="card-img" />
+              <div class="card-overlay"></div>
+              <span class="card-badge">🇳🇴 Noruega</span>
+              <span class="card-tipo">Natureza</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Fiordes Noruegueses</h3>
+              <p class="card-region">Europa do Norte</p>
+              <p class="card-desc">Penhascos de centenas de metros mergulhando em águas cristalinas formam uma das paisagens mais dramáticas do planeta. No inverno, as Auroras Boreais iluminam o céu ártico.</p>
+              <div class="card-meta">
+                <span class="meta-item">📅 Verão: Jun – Ago | Aurora: Dez – Fev</span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- regiões -->
+    <section class="regioes-section" id="regioes">
+      <div class="container">
+        <h2 class="section-title">Explore por Região</h2>
+        <div class="regioes-grid">
+          <div class="regiao-card" style="--regiao-cor: #1a3a5c;">
+            <div class="regiao-mapa">🌍</div>
+            <h3>Europa Ocidental</h3>
+            <p>França, Alemanha, Países Baixos, Bélgica, Portugal</p>
+            <ul class="regiao-lista">
+              <li>Paris e a Costa Azul</li>
+              <li>Amsterdam e seus canais</li>
+              <li>Lisboa e o Porto</li>
+              <li>Baviera e Berlim</li>
+            </ul>
+          </div>
+          <div class="regiao-card" style="--regiao-cor: #7a2e0e;">
+            <div class="regiao-mapa">☀️</div>
+            <h3>Europa do Sul</h3>
+            <p>Itália, Espanha, Grécia, Croácia, Portugal</p>
+            <ul class="regiao-lista">
+              <li>Roma, Florença e Veneza</li>
+              <li>Santorini e Mykonos</li>
+              <li>Costa Dálmata croata</li>
+              <li>Andaluzia espanhola</li>
+            </ul>
+          </div>
+          <div class="regiao-card" style="--regiao-cor: #1a4d3a;">
+            <div class="regiao-mapa">🏔️</div>
+            <h3>Europa Central</h3>
+            <p>Áustria, Suíça, Tchéquia, Hungria, Polônia</p>
+            <ul class="regiao-lista">
+              <li>Viena e seus palácios</li>
+              <li>Praga medieval</li>
+              <li>Alpes Suíços</li>
+              <li>Budapeste às margens do Danúbio</li>
+            </ul>
+          </div>
+          <div class="regiao-card" style="--regiao-cor: #2d1a5c;">
+            <div class="regiao-mapa">🌌</div>
+            <h3>Europa do Norte</h3>
+            <p>Noruega, Islândia, Suécia, Finlândia, Dinamarca</p>
+            <ul class="regiao-lista">
+              <li>Aurora Boreal na Islândia</li>
+              <li>Fiordes noruegueses</li>
+              <li>Copenhague e design escandinavo</li>
+              <li>Lagos e florestas da Finlândia</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- rodapé do site -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Guia editorial de viagens na Europa · Liga Steam | Bianca Souza © 2026</p>
+      <button class="btn-restaurar">Restaurar exemplos</button>
+    </div>
+  </footer>
+
+</body>
+</html>
